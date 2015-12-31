@@ -1,6 +1,6 @@
 <strong>Welcome on this site dedicated to the ''SVXLink Card''</strong>
 
-[[File:Logo_SVXLinkCard_HD.gif|thumb|300px|Logo of the Project]]
+![Logo](http://svx.f5uii.net/lib/exe/fetch.php?cache=&media=wiki:300px-logo_svxlinkcard_hd.gif)
 
 This project is in developement by 
 * Juan F8ASB [http://www.f8asb.com f8asb.com]
