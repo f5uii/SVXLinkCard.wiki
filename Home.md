@@ -17,4 +17,4 @@ This electronic board will be installed over a Raspberry Pi CPU card (Version 2,
   * a radio receiver (RX)
 
 
-{{youtube>HMhOBcN50yM?medium}}
+![SVXLink Card](http://svx.f5uii.net/lib/exe/fetch.php?cache=&media=undefined:svxlink_card.jpg)
