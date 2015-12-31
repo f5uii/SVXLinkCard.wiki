@@ -9,7 +9,7 @@ This project is in developement by
 was initiated by Juan, during a public presentation of the amateur radio repeater in Vosges, F1ZBV [[http://www.ra88.org/radio-club-f8khp/rencontre-f1zbvf1zbu-le-17-mai-2015/| the 17th may of 2015]].
 
 
-===== Presentation =====
+# Presentation
 
 This electronic board will be installed over a Raspberry Pi CPU card (Version 2, or version B+). It will be in interface with 
   * a radio transmiter/receiver (Link)
